@@ -1,5 +1,3 @@
-# G7WFC UltraLog
-
 ![G7WFC UltraLog](assets/ultralog-banner.png)
 
 **0.2.0 (Public Beta) · Windows x64 · Freeware**
