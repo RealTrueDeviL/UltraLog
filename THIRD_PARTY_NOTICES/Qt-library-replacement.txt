@@ -1,0 +1,13 @@
+Qt, PySide6 and Shiboken6 — LGPL library replacement
+
+These third-party libraries are used under the GNU Lesser General Public License version 3. Their licence rights remain separate from UltraLog's proprietary freeware terms, including permitted modification and reverse engineering for debugging such modifications.
+
+Library replacement is an advanced option; normal users do not need to change any files. Keep a backup of your logbook and settings first.
+
+1. Close UltraLog. Copy the complete installed application version directory, containing UltraLog.exe, LICENSE.txt and _internal, to a separate writable directory. Keep the managed installation unchanged.
+2. In that copy, replace the LGPL components under _internal/PySide6 and _internal/shiboken6 with interface-compatible builds, including matching Qt plugins and dependent libraries where needed. Match Windows x64, Python ABI, Qt/PySide/Shiboken interfaces and required exports. Keep copyright and licence notices. Do not replace UltraLog's proprietary executable or other application files.
+3. Run UltraLog.exe directly from the copied directory. The managed updater shortcut deliberately checks the original installation inventory and rejects changed files; it is not the launcher for your modified copy. Do not disable its verification or edit its receipt.
+
+Updates apply to the managed installation. Recreate your separate copy after an update when necessary. Library replacement does not grant rights to modify UltraLog's proprietary code or remove third-party notices.
+
+Matching corresponding-source information must accompany the official release download. The Qt 6.12.1 base and SVG source archives and PySide/Shiboken 6.12.1 source archive are required for the presently packaged libraries; preserve their upstream licence texts and source notices.

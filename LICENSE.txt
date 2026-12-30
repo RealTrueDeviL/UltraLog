@@ -1,0 +1,32 @@
+G7WFC UltraLog – Public Beta Freeware Licence
+
+Copyright © 2026 Richard Smith (G7WFC). All rights reserved.
+
+Throughout this licence, G7WFC refers to Richard Smith, the developer and copyright owner of UltraLog.
+
+1. Free use
+G7WFC grants you a non-exclusive right to install and use UltraLog for personal amateur radio activities and amateur radio club activities, without a mandatory payment or subscription. You may keep backup copies for these purposes. This permission does not transfer ownership of the software. Please share the official GitHub download link rather than independently hosting installer copies.
+
+2. Ownership and closed-source distribution
+UltraLog's original software, branding and documentation remain the intellectual property of G7WFC or their respective owners. UltraLog is distributed in compiled, closed-source form. This licence does not grant a right to receive its proprietary source code. You retain ownership of your own logbook records and other content.
+
+3. Restrictions
+Except with the copyright owner's written permission, you may not modify or create derivative versions of UltraLog's proprietary code, sell or resell UltraLog, charge for access to it, or distribute modified copies as UltraLog. Do not remove proprietary notices. These restrictions do not prevent use of supported customisation or data import/export features. They apply only to the extent permitted by applicable law, and do not restrict rights that cannot lawfully be excluded, including any applicable rights of interoperability, observation, testing, backup or decompilation.
+
+4. Third-party rights
+Third-party software and reference data are governed by their own applicable licences and notices. Those terms take precedence for those components. Nothing in this licence limits rights to use, modify, replace, reverse engineer for debugging permitted modifications, obtain source for, or redistribute third-party components where their licences grant those rights. See Third-party Licences and the notices supplied with the application.
+
+5. Beta software
+Beta releases may contain errors, incomplete features or compatibility limitations. Verify important results, imported records and service submissions independently. Beta availability does not promise a particular release date, ongoing service, future feature or support commitment.
+
+6. Backups and user responsibilities
+You are responsible for maintaining regular, independently stored backups of your logbooks, settings and other important data, and checking that your backups can be restored. Keep a backup before updates and imports. UltraLog's backup tools do not replace that responsibility. You remain responsible for lawful amateur radio operation and for information submitted to external services.
+
+7. Warranty
+To the extent permitted by applicable law, UltraLog is provided as is and as available, without a promise that it will be uninterrupted, error-free, suitable for every purpose or compatible with every system or external service. No warranty exclusion overrides mandatory statutory rights or warranties that cannot lawfully be excluded.
+
+8. Liability
+To the extent permitted by applicable law, G7WFC excludes liability for indirect or consequential losses arising from the use of UltraLog. Liability for other loss is limited only where and to the extent such a limitation is lawful and reasonable. Nothing excludes or limits liability for death or personal injury caused by negligence, fraud or fraudulent misrepresentation, or any other liability that cannot lawfully be excluded or limited. Mandatory consumer protections remain unaffected.
+
+9. Voluntary contributions
+Financial contributions are entirely voluntary. They are not required to download or use UltraLog, do not unlock restricted features or paid benefits, and do not purchase a subscription, warranty or entitlement to future development or support.
